@@ -1,0 +1,11 @@
+# Compiled Java classes
+*.class
+
+# Generated CSV datasets
+*.csv
+
+# IDE & OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
