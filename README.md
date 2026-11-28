@@ -12,9 +12,7 @@ A pure Java implementation of a Multi-Layer Perceptron (MLP) neural network buil
 
 ## Project Structure
 ```text
-├── src/
-│   ├── Sdt.java     # Synthetic dataset generator (train.csv, test.csv, point.csv)
-│   ├── Mlp2.java    # 2-hidden-layer MLP classifier
-│   └── Mlp3.java    # 3-hidden-layer MLP classifier
-├── .gitignore
-└── README.md
+javac *.java
+java Sdt
+java Mlp2
+java Mlp3
